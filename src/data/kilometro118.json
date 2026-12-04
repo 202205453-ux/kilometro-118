@@ -1,0 +1,1727 @@
+{
+  "edition": {
+    "title": "Kilómetro 118",
+    "slug": "kilometro-118-arque-diciembre-2026",
+    "issue_number": 118,
+    "subtitle": "Valle, río y memoria · Periódico de Arque",
+    "locality": "Arque, Cochabamba · Bolivia",
+    "issue_date": "2026-12-01",
+    "page_count": 16,
+    "cover_xref": 14,
+    "cover_page": 1,
+    "cover_alt": "Comunarias siguen el debate en una reunión comunal de Arque.",
+    "editorial_credits": [
+      {
+        "role": "Carrera",
+        "name": "Comunicación Social"
+      },
+      {
+        "role": "Materia",
+        "name": "Periodismo Digital"
+      },
+      {
+        "role": "Docente",
+        "name": "Soto Pareja Juan Carlos"
+      },
+      {
+        "role": "Gestión",
+        "name": "2/2026"
+      },
+      {
+        "role": "Estudiante",
+        "name": "Lopez Villca Nayely Noelia"
+      },
+      {
+        "role": "Estudiante",
+        "name": "Barboza Yapur Linda Betsaida"
+      },
+      {
+        "role": "Estudiante",
+        "name": "Sanabria Diaz Rossemary"
+      },
+      {
+        "role": "Estudiante",
+        "name": "Camila Avril Morales Villarroel"
+      }
+    ],
+    "cover_image_path": "/images/kilometro118/page-01-x14.webp",
+    "cover_image_alt": "Comunarias siguen el debate en una reunión comunal de Arque."
+  },
+  "categories": [
+    {
+      "name": "Comunidad",
+      "slug": "comunidad",
+      "description": "Historias y vida comunitaria de Arque.",
+      "sort_order": 1
+    },
+    {
+      "name": "Editorial",
+      "slug": "editorial",
+      "description": "Opinión y análisis de la edición.",
+      "sort_order": 2
+    },
+    {
+      "name": "Infraestructura",
+      "slug": "infraestructura",
+      "description": "Obras, caminos y servicios para Arque.",
+      "sort_order": 3
+    },
+    {
+      "name": "Actualidad",
+      "slug": "actualidad",
+      "description": "Coyuntura y organización local.",
+      "sort_order": 4
+    },
+    {
+      "name": "Economía",
+      "slug": "economia",
+      "description": "Producción, agricultura y economía local.",
+      "sort_order": 5
+    },
+    {
+      "name": "Territorio",
+      "slug": "territorio",
+      "description": "Río, paisaje y riesgos del valle.",
+      "sort_order": 6
+    },
+    {
+      "name": "Viajes",
+      "slug": "viajes",
+      "description": "Transporte y datos útiles para llegar a Arque.",
+      "sort_order": 7
+    },
+    {
+      "name": "Historia",
+      "slug": "historia",
+      "description": "Memoria e historia del municipio.",
+      "sort_order": 8
+    },
+    {
+      "name": "Patrimonio",
+      "slug": "patrimonio",
+      "description": "Arquitectura y patrimonio construido.",
+      "sort_order": 9
+    },
+    {
+      "name": "Cultura",
+      "slug": "cultura",
+      "description": "Sabores, fiestas y tradiciones de Arque.",
+      "sort_order": 10
+    },
+    {
+      "name": "Turismo",
+      "slug": "turismo",
+      "description": "Atractivos, recorridos y relatos locales.",
+      "sort_order": 11
+    },
+    {
+      "name": "Deportes",
+      "slug": "deportes",
+      "description": "Encuentros y deporte comunal de Arque.",
+      "sort_order": 12
+    }
+  ],
+  "author": {
+    "display_name": "Equipo editorial de Kilómetro 118",
+    "slug": "equipo-editorial-kilometro-118"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "slug": "un-valle-que-habla-por-si-mismo",
+      "title": "Un valle que habla por sí mismo",
+      "subtitle": null,
+      "excerpt": "Un municipio que se mira desde lo que se ve en sus calles y se escucha en sus comunidades.",
+      "category": "comunidad",
+      "category_name": "Comunidad",
+      "format": "editorial",
+      "language": "es",
+      "page_start": 2,
+      "page_end": 2,
+      "display_order": 1,
+      "is_featured": false,
+      "published_at": "2026-12-01T12:00:00-04:00",
+      "date": "Diciembre de 2026",
+      "date_time": "2026-12-01",
+      "reading_time": 1,
+      "image": "/images/kilometro118/page-02-x25.webp",
+      "image_alt": "Letrero de bienvenida a Arque junto al valle y las montañas.",
+      "image_credit": "«Bienvenidos a Arque»: el letrero recibe al viajero a la entrada del pueblo, entre árboles, viviendas y la muralla de cerros.",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Llegar a Arque es entrar a un corredor de montañas. El río ocupa el fondo, ancho y pedregoso, y a sus costados se acomodan las parcelas, los árboles y las casas. El pueblo, capital de la provincia del mismo nombre, mira desde la margen un paisaje que cambia de color según la hora y la estación."
+        },
+        {
+          "type": "paragraph",
+          "text": "Viajamos con una idea sencilla: contar este municipio desde lo que se ve en sus calles y desde lo que sus comunidades discuten. Recorrimos el centro, nos detuvimos en la plaza y el templo, caminamos por empedrados y tramos de tierra, miramos el río crecido y asistimos al ampliado en el que la Central Sindical rindió cuentas a sus bases."
+        },
+        {
+          "type": "paragraph",
+          "text": "Encontramos dos Arques que conviven. Uno guarda la memoria de un municipio nacido en los primeros meses de la República, de una estación de tren y de un día de 1969 que lo puso en las noticias del mundo. El otro tiene urgencias muy concretas: agua para beber, pozos, aulas, riego, defensivos y un camino que no se corte cuando llueve."
+        },
+        {
+          "type": "paragraph",
+          "text": "Estas páginas reúnen ambos. No son una postal ni una lista de quejas. Son el retrato de un lugar que trabaja la tierra, se organiza en sindicatos, conversa en quechua y en castellano y todavía espera que muchas promesas se conviertan en obra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Al lector le proponemos recorrerlas en orden o saltar donde quiera: primero la opinión y la asamblea, luego las obras, el campo y el río, y después el viaje, la historia, las casas, la mesa, la fiesta y la gente. Cada sección puede leerse sola, pero todas hablan del mismo valle."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gracias a quienes nos señalaron el camino, nos explicaron los horarios del trufi, nos dejaron escuchar sus deliberaciones y nos permitieron mirar de cerca su trabajo."
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/kilometro118/page-02-x25.webp",
+          "alt_text": "Letrero de bienvenida a Arque junto al valle y las montañas.",
+          "caption": "«Bienvenidos a Arque»: el letrero recibe al viajero a la entrada del pueblo, entre árboles, viviendas y la muralla de cerros."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "arque-no-puede-seguir-esperando",
+      "title": "Arque no puede seguir esperando la próxima gestión",
+      "subtitle": null,
+      "excerpt": "Uno de los primeros municipios de la República necesita agua, caminos seguros y un patrimonio cuidado, con fechas y presupuestos a la vista de todos.",
+      "category": "editorial",
+      "category_name": "Editorial",
+      "format": "editorial",
+      "language": "es",
+      "page_start": 3,
+      "page_end": 3,
+      "display_order": 2,
+      "is_featured": false,
+      "published_at": "2026-12-01T12:00:00-04:00",
+      "date": "Diciembre de 2026",
+      "date_time": "2026-12-01",
+      "reading_time": 3,
+      "image": "/images/kilometro118/page-03-x33.webp",
+      "image_alt": "Plaza de Arque bajo árboles y palmeras.",
+      "image_credit": "La plaza de Arque, a la sombra de árboles añosos y palmeras: el lugar donde el pueblo se encuentra.",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Hay una frase que en Arque se oye con demasiada facilidad: no hay plata. La dirigencia la escuchó de la Alcaldía cuando preguntó por las mallas, las pelotas y los trofeos del campeonato comunal. Con otras palabras, la misma explicación acompaña la demora del Puente María y las herramientas que no llegan. La escasez de recursos es real, pero no puede convertirse en la única respuesta que un gobierno ofrece a su población."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sostenemos que Arque necesita pasar de la lista de pedidos al calendario de cumplimiento. Las comunidades ya hicieron su parte: en la reunión del 16 de julio con la Alcaldía pusieron sobre la mesa lo que falta para el plan de cinco años. Valle Khochi pide refaccionar su coliseo; Ch’agu, abrir camino y perforar un pozo; Perasani, tres aulas y agua potable; Tarakachi y Vinto, agua y pozo; Chapapani Chico y sectores vecinos, caminos, microrriegos y mangueras. Nada de eso es un lujo."
+        },
+        {
+          "type": "heading",
+          "text": "El agua primero"
+        },
+        {
+          "type": "paragraph",
+          "text": "Un municipio agrícola no puede planificar su futuro sin resolver el agua. La que se bebe y la que riega. El proyecto de manejo de microcuenca anunciado para veinticinco comunidades es la mejor noticia del año, precisamente porque piensa más allá de un grifo: mira la ladera, la vertiente y el cauce. Debe tener estudio, financiamiento y un cronograma que cualquier comunario pueda consultar."
+        },
+        {
+          "type": "paragraph",
+          "text": "El mismo río que riega también destruye. En 2021 las riadas derribaron viviendas y arrasaron cultivos; en marzo de 2025 Defensa Civil contaba más de trescientas familias afectadas en el municipio. Entregar ayuda después del desastre es necesario, pero insuficiente. Los defensivos, el encauzamiento y el cuidado de las cuencas cuestan menos que reconstruir cada temporada."
+        },
+        {
+          "type": "heading",
+          "text": "Caminos y puente"
+        },
+        {
+          "type": "paragraph",
+          "text": "El asfaltado hacia Arque figura en las proyecciones del Plan Operativo Anual 2027. Proyectar no es construir. Pedimos que la Alcaldía y la Gobernación informen, antes de que termine el primer trimestre, qué tramo se hará, con qué dinero y en qué plazo. La misma claridad corresponde al Puente María: cuánto falta, quién lo debe financiar y cuándo volverán las máquinas."
+        },
+        {
+          "type": "heading",
+          "text": "El patrimonio no es adorno"
+        },
+        {
+          "type": "paragraph",
+          "text": "Arque tiene un templo antiguo, casas de adobe sobre cimientos de piedra, portales labrados, un letrero ferroviario que todavía marca su altura y una plaza con memoria. Cada pared que cae sin registro es una página arrancada. Un inventario municipal, hecho con las escuelas y los vecinos mayores, sería un primer paso de bajo costo. La Carta Orgánica ya ordena proteger los bienes materiales e inmateriales: toca cumplirla."
+        },
+        {
+          "type": "paragraph",
+          "text": "La responsabilidad no es solo de las autoridades. La propia asamblea reconoció que algunos sindicatos llegan con uno o dos delegados. Sin bases presentes, los acuerdos pierden fuerza y el control social se debilita."
+        },
+        {
+          "type": "heading",
+          "text": "Los que se van"
+        },
+        {
+          "type": "paragraph",
+          "text": "Entre el censo de 2001 y el de 2024 el municipio pasó de 11.806 habitantes a 10.632. Detrás de la resta hay jóvenes que salen a estudiar o a trabajar y no siempre regresan. Nadie se queda solamente por cariño. Se queda quien encuentra aula, atención de salud, agua para sembrar y una vía por donde vender."
+        },
+        {
+          "type": "paragraph",
+          "text": "Por eso rechazamos la idea de que estas obras sean favores. Son la condición para que el derecho a vivir en el campo no dependa del aguante de cada familia. El presupuesto anunciado para salud y las inscripciones en el plan operativo deben convertirse en informes periódicos, leídos en voz alta en cada ampliado y en las dos lenguas del municipio."
+        },
+        {
+          "type": "paragraph",
+          "text": "La Gobernación tiene su parte. Los compromisos de campaña sobre caminos, empedrados, puente y producción fueron recordados cara a cara. Cumplirlos, o explicar con documentos por qué no, es lo mínimo que se debe a una dirigencia que madrugó para pedirlo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Arque se llama a sí mismo la larga travesía. Ha recorrido bastante. Merece que el próximo tramo no vuelva a hacerse a pie, entre barro y promesas."
+        },
+        {
+          "type": "heading",
+          "text": "Las cuentas de Arque"
+        },
+        {
+          "type": "list",
+          "text": "25 comunidades en el proyecto de microcuenca.\n300+ familias afectadas por las riadas de marzo de 2025.\n10.632 habitantes en 2024; en 2001 eran 11.806."
+        },
+        {
+          "type": "heading",
+          "text": "Lo que pedimos"
+        },
+        {
+          "type": "list",
+          "text": "Calendario público de las obras del plan quinquenal.\nDiseño y fondos para la microcuenca de 25 comunidades.\nDefensivos antes de la temporada de lluvias.\nInforme del Puente María y del asfaltado.\nInventario del patrimonio del pueblo."
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/kilometro118/page-03-x33.webp",
+          "alt_text": "Plaza de Arque bajo árboles y palmeras.",
+          "caption": "La plaza de Arque, a la sombra de árboles añosos y palmeras: el lugar donde el pueblo se encuentra."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "una-sala-llena-de-cuentas-pendientes",
+      "title": "Una sala llena de cuentas pendientes",
+      "subtitle": "Arque pide agua, caminos y el Puente María",
+      "excerpt": "Las comunidades llevan al plan quinquenal pozos, aulas y riego, mientras reclaman obras que la falta de presupuesto mantiene en espera.",
+      "category": "comunidad",
+      "category_name": "Comunidad",
+      "format": "reportage",
+      "language": "es",
+      "page_start": 4,
+      "page_end": 4,
+      "display_order": 3,
+      "is_featured": true,
+      "published_at": "2026-12-01T12:00:00-04:00",
+      "date": "Diciembre de 2026",
+      "date_time": "2026-12-01",
+      "reading_time": 2,
+      "image": "/images/kilometro118/page-01-x14.webp",
+      "image_alt": "Comunarias siguen el debate en una reunión comunal de Arque.",
+      "image_credit": "Comunarias siguen el debate en una reunión comunal de Arque. La participación de las bases sostiene la agenda de pedidos.",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Antes de cualquier discurso vino la lista. Valle Khochi, Tarakachi, Vinto, Chapapani Chico, Ch’agu, Perasani, la Villa de Arque: los dirigentes fueron nombrando a las comunidades y respondiendo por ellas. La asistencia no es un trámite en una organización donde cada acuerdo obliga a quienes lo toman."
+        },
+        {
+          "type": "paragraph",
+          "text": "Luego asomó el primer desacuerdo. Unos proponían tratar únicamente los puntos importantes, porque las bases debían volver a sus comunidades y los caminos no perdonan la noche. Otros respondían que el orden del día se había establecido para cumplirse y que primero había que escuchar los informes. Fue una dirigente quien destrabó la discusión: pidió inaugurar oficialmente el ampliado y avanzar punto por punto. Así se hizo."
+        },
+        {
+          "type": "paragraph",
+          "text": "En la inauguración se habló de unidad, de respeto a estatutos y reglamentos y de disciplina sindical. También se advirtió que habrá llamadas de atención y sanciones para quienes abandonen la reunión antes del final."
+        },
+        {
+          "type": "heading",
+          "text": "El informe"
+        },
+        {
+          "type": "paragraph",
+          "text": "La directiva, incluido el responsable de Hacienda, dio cuenta de lo hecho desde el 11 de julio. Relató la reunión del 16 de ese mes con la Alcaldía para ordenar las demandas del plan de cinco años; el avance del proyecto de microcuenca; la organización de una feria agropecuaria anunciada para octubre, y la participación en el ampliado provincial del 19 de julio, donde se evaluaron las elecciones subnacionales y la representación lograda en la Gobernación, la Alcaldía y la Asamblea Departamental."
+        },
+        {
+          "type": "heading",
+          "text": "Madrugada con el gobernador"
+        },
+        {
+          "type": "paragraph",
+          "text": "Uno de los momentos de mayor atención fue el relato de la audiencia del 15 de septiembre, fijada a las cinco de la mañana, con el Gobernador de Cochabamba. La dirigencia le recordó los compromisos de campaña: caminos, empedrados, el Puente María y proyectos productivos."
+        },
+        {
+          "type": "paragraph",
+          "text": "La sesión también miró hacia adentro. Se cuestionó que al ampliado del 23 de agosto algunos sindicatos enviaran apenas dos representantes y se recordó que las resoluciones tienen seguimiento durante noventa días."
+        },
+        {
+          "type": "paragraph",
+          "text": "La jornada dejó una impresión clara. La asamblea funciona como un parlamento del campo: allí se rinde cuentas, se reclama, se discute el método y se decide. Las mujeres, muchas de ellas tejiendo mientras escuchaban, no fueron espectadoras."
+        },
+        {
+          "type": "heading",
+          "text": "El orden de la jornada"
+        },
+        {
+          "type": "list",
+          "text": "Lista de comunidades y debate sobre la agenda.\nInauguración y control de asistencia.\nInforme de gestión y demandas.\nSituación política y audiencia con el Gobernador.\nEconomía y programas productivos.\nAsistencia a ampliados y deporte."
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/kilometro118/page-01-x14.webp",
+          "alt_text": "Comunarias siguen el debate en una reunión comunal de Arque.",
+          "caption": "Comunarias siguen el debate en una reunión comunal de Arque. La participación de las bases sostiene la agenda de pedidos."
+        },
+        {
+          "path": "/images/kilometro118/page-04-x40.webp",
+          "alt_text": "Dirigentes y bases en el salón de reuniones. Sombreros, aguayos y bancas de madera durante una sesión que se llevó en quechua y castellano.",
+          "caption": "Dirigentes y bases en el salón de reuniones. Sombreros, aguayos y bancas de madera durante una sesión que se llevó en quechua y castellano."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "agua-aulas-y-riego-la-lista-de-las-comunidades",
+      "title": "Agua, aulas y riego: la lista que cada comunidad llevó",
+      "subtitle": null,
+      "excerpt": "Los pedidos entregados en julio a la Alcaldía deben orientar la inversión municipal del próximo quinquenio.",
+      "category": "infraestructura",
+      "category_name": "Infraestructura",
+      "format": "reportage",
+      "language": "es",
+      "page_start": 5,
+      "page_end": 5,
+      "display_order": 4,
+      "is_featured": false,
+      "published_at": "2026-12-01T12:00:00-04:00",
+      "date": "Diciembre de 2026",
+      "date_time": "2026-12-01",
+      "reading_time": 2,
+      "image": "/images/kilometro118/page-05-x47.webp",
+      "image_alt": "Camino de ripio que une comunidades de Arque.",
+      "image_credit": "Camino de ripio que une comunidades. Abrir y mantener vías es uno de los pedidos que más se repite.",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Del cuaderno de pedidos a la obra"
+        },
+        {
+          "type": "paragraph",
+          "text": "El Plan Operativo Anual, el POA, es el documento donde el municipio anota qué hará con su dinero cada gestión. Cuando la Central habla de un plan para cinco años, se refiere a ordenar con anticipación qué obras entrarán primero y cuáles después. Por eso la reunión del 16 de julio fue decisiva: lo que no se registra difícilmente se financia."
+        },
+        {
+          "type": "paragraph",
+          "text": "La lista muestra un patrón. En cuatro de los cinco bloques aparece el agua, sea potable, de pozo o de riego. En Perasani se suma la escuela, que necesita tres aulas. En Valle Khochi el pedido se concentra en el coliseo y la planimetría, el plano que ordena límites y espacios."
+        },
+        {
+          "type": "paragraph",
+          "text": "La microcuenca es la apuesta mayor. Según el informe, alcanzará a veinticinco comunidades, entre ellas Perasani, Tarakachi y Vinto. Manejar una microcuenca significa cuidar toda el área que alimenta una corriente: proteger vertientes, frenar la erosión de las laderas y conducir el agua hasta las parcelas sin desperdiciarla. En un relieve tan quebrado, esas tareas deciden si hay segunda siembra o tierra seca."
+        },
+        {
+          "type": "heading",
+          "text": "Salud"
+        },
+        {
+          "type": "paragraph",
+          "text": "La dirigencia informó un presupuesto de 2.860.000 bolivianos destinado al sector salud. El dato fue recibido como un avance, y abre preguntas que las comunidades tienen derecho a seguir: qué postas recibirán equipos, cuánto irá a personal e insumos y cómo se atenderá a quienes viven lejos del centro poblado. La distancia es parte del problema sanitario: una emergencia en una comunidad alta puede depender del estado de una sola senda o del nivel del río."
+        },
+        {
+          "type": "heading",
+          "text": "Quién decide y cómo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Una demanda no se convierte en obra por el solo hecho de pronunciarla. Debe tener un perfil o estudio, un costo estimado y un lugar en el presupuesto de una gestión concreta. Las obras grandes, además, suelen necesitar el concurso de la Gobernación o del nivel nacional."
+        },
+        {
+          "type": "paragraph",
+          "text": "Por eso conviene que cada subcentral nombre responsables de seguimiento, guarde copia de las actas firmadas con la Alcaldía y pida audiencias antes de que se cierre el plan de cada año, no después. La Participación y Control Social es un derecho reconocido por la Constitución."
+        },
+        {
+          "type": "heading",
+          "text": "Escuela y deporte"
+        },
+        {
+          "type": "paragraph",
+          "text": "Las tres aulas de Perasani resumen una necesidad que se repite en el área rural: crecer en espacio para que ningún curso se quede apretado o afuera. El coliseo de Valle Khochi, con su pedido de enmallado, apunta a lo mismo desde el deporte: tener un lugar propio y seguro para reunirse."
+        },
+        {
+          "type": "heading",
+          "text": "Pedidos por comunidad"
+        },
+        {
+          "type": "list",
+          "text": "Valle Khochi: Refacción del coliseo, planimetría y enmallado\nCh’agu: Apertura de camino y perforación de pozo\nPerasani: Tres aulas para el colegio y agua potable\nTarakachi y Vinto: Agua potable y perforación de pozo\nChapapani Chico y sectores: Apertura de caminos, microrriegos y mangueras"
+        },
+        {
+          "type": "heading",
+          "text": "Para hacer seguimiento"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cada comunidad puede pedir por escrito: el nombre del proyecto inscrito, la gestión en la que figura, el monto asignado y el responsable técnico."
+        },
+        {
+          "type": "paragraph",
+          "text": "Con esos cuatro datos, el control social deja de depender de la memoria."
+        },
+        {
+          "type": "paragraph",
+          "text": "Esos datos deben leerse en el ampliado y explicarse también en quechua."
+        },
+        {
+          "type": "paragraph",
+          "text": "Un cuaderno de seguimiento por comunidad basta para empezar."
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/kilometro118/page-05-x47.webp",
+          "alt_text": "Camino de ripio que une comunidades de Arque.",
+          "caption": "Camino de ripio que une comunidades. Abrir y mantener vías es uno de los pedidos que más se repite."
+        },
+        {
+          "path": "/images/kilometro118/page-05-x48.webp",
+          "alt_text": "Cargador, volqueta y excavadora bajo techo. La maquinaria es clave para abrir caminos y limpiar el cauce.",
+          "caption": "Cargador, volqueta y excavadora bajo techo. La maquinaria es clave para abrir caminos y limpiar el cauce."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "el-puente-maria-sigue-sin-cruzar",
+      "title": "El Puente María sigue sin cruzar",
+      "subtitle": null,
+      "excerpt": "La falta de recursos en la Gobernación frena el puente; el asfaltado hacia Arque aparece recién en las proyecciones de 2027.",
+      "category": "infraestructura",
+      "category_name": "Infraestructura",
+      "format": "news",
+      "language": "es",
+      "page_start": 6,
+      "page_end": 6,
+      "display_order": 5,
+      "is_featured": false,
+      "published_at": "2026-12-01T12:00:00-04:00",
+      "date": "Diciembre de 2026",
+      "date_time": "2026-12-01",
+      "reading_time": 2,
+      "image": "/images/kilometro118/page-06-x55.webp",
+      "image_alt": "Un hombre empuja una carretilla sobre el lecho embarrado del río.",
+      "image_credit": "Un hombre empuja su carretilla sobre el lecho embarrado. Donde no hay paso seguro, la carga se mueve a fuerza de brazos.",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "En el ampliado, el Puente María volvió a mencionarse como una deuda. La explicación que llegó a las bases fue la falta de presupuesto para continuar la obra. La audiencia de madrugada con el Gobernador, el 15 de septiembre, sirvió para recordarla junto con otros compromisos de campaña: caminos, empedrados y proyectos productivos."
+        },
+        {
+          "type": "paragraph",
+          "text": "La dirigencia relacionó la escasez con el recorte o la demora de transferencias desde el nivel central y con el debate sobre el reparto 50/50 de los recursos entre el Estado central y las regiones. Mientras esa discusión se resuelve lejos, aquí las consecuencias son inmediatas."
+        },
+        {
+          "type": "paragraph",
+          "text": "El asfaltado en Arque figura entre los proyectos mencionados para el POA 2027. La inscripción es un primer paso; todavía deberán conocerse el tramo, el monto y el calendario."
+        },
+        {
+          "type": "heading",
+          "text": "Vivir con caminos de tierra"
+        },
+        {
+          "type": "paragraph",
+          "text": "Salir de la capital provincial hacia las comunidades es avanzar entre cortes de roca, taludes que se desmoronan y cruces de río. En temporada seca, el polvo; en lluvias, el barro y las piedras. Vimos vehículos atravesando el cauce con equipaje amarrado en la parrilla y vecinos caminando largos trechos de ripio."
+        },
+        {
+          "type": "paragraph",
+          "text": "Un mal camino encarece todo: el flete de la papa, el material de construcción, el viaje al hospital. Por eso la demanda vial no es una más. Es la que condiciona las otras."
+        },
+        {
+          "type": "paragraph",
+          "text": "En el área urbana hay avances visibles. Una placa registra el mejoramiento de calles del radio urbano de la Villa de Arque, ejecutado dentro de un programa nacional de empleo de emergencia, con financiamiento de FONPLATA y el Gobierno Autónomo Municipal. El contraste es evidente: el empedrado del centro muestra lo que se logra cuando una obra tiene fondos y se concluye."
+        },
+        {
+          "type": "heading",
+          "text": "Lo que hace falta aclarar"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tres preguntas quedan abiertas para la próxima audiencia. La primera: cuál es el avance físico del Puente María y cuánto dinero falta para entregarlo. La segunda: qué institución asume ese saldo y en qué gestión. La tercera: qué comprende exactamente el asfaltado proyectado, desde dónde y hasta dónde."
+        },
+        {
+          "type": "paragraph",
+          "text": "Las respuestas por escrito permitirían a las comunidades distinguir entre una obra detenida, una obra reprogramada y una promesa sin respaldo. También ayudarían a las autoridades que asumieron este año a mostrar qué heredaron y qué se proponen resolver durante su mandato."
+        },
+        {
+          "type": "heading",
+          "text": "Mientras tanto"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hasta que el puente se concluya, cada temporada de lluvias exigirá prudencia: preguntar por el nivel del agua antes de salir, no cruzar de noche una crecida y avisar a la comunidad cuando un tramo quede cortado. Son cuidados que los transportistas y vecinos conocen de memoria, pero que no deberían reemplazar a la infraestructura."
+        },
+        {
+          "type": "heading",
+          "text": "Estado de las obras"
+        },
+        {
+          "type": "list",
+          "text": "Puente María: Demorado por falta de recursos.\nAsfaltado: Proyectado en el POA 2027.\nCalles urbanas: Mejoramiento registrado en placa de 2023."
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/kilometro118/page-06-x55.webp",
+          "alt_text": "Un hombre empuja una carretilla sobre el lecho embarrado del río.",
+          "caption": "Un hombre empuja su carretilla sobre el lecho embarrado. Donde no hay paso seguro, la carga se mueve a fuerza de brazos."
+        },
+        {
+          "path": "/images/kilometro118/page-06-x56.webp",
+          "alt_text": "Placa del mejoramiento de calles urbanas de la Villa de Arque, financiado por FONPLATA (2023).",
+          "caption": "Placa del mejoramiento de calles urbanas de la Villa de Arque, financiado por FONPLATA (2023)."
+        },
+        {
+          "path": "/images/kilometro118/page-06-x57.webp",
+          "alt_text": "La vía se abre paso junto a un farallón de roca. El mantenimiento es permanente.",
+          "caption": "La vía se abre paso junto a un farallón de roca. El mantenimiento es permanente."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "emergencia-sindical-por-decretos-y-detencion",
+      "title": "Emergencia sindical por decretos y detención de dirigente",
+      "subtitle": null,
+      "excerpt": "El ampliado de Arque debatió el rechazo a decretos del Gobierno, el proceso contra el dirigente campesino Nelson Virreira y el seguimiento de sus acuerdos.",
+      "category": "actualidad",
+      "category_name": "Actualidad",
+      "format": "chronicle",
+      "language": "es",
+      "page_start": 7,
+      "page_end": 7,
+      "display_order": 6,
+      "is_featured": false,
+      "published_at": "2026-12-01T12:00:00-04:00",
+      "date": "Diciembre de 2026",
+      "date_time": "2026-12-01",
+      "reading_time": 2,
+      "image": "/images/kilometro118/page-04-x40.webp",
+      "image_alt": "Dirigentes y bases en el salón de reuniones de Arque.",
+      "image_credit": "Dirigentes y bases en el salón de reuniones. Sombreros, aguayos y bancas de madera durante una sesión que se llevó en quechua y castellano.",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "La situación nacional también entró a la sala. La asamblea expresó su rechazo a decretos del Gobierno que considera contrarios a la Constitución Política del Estado y recordó las marchas iniciadas el 4 de septiembre. Se informó que los ampliados departamentales, con las 16 provincias de Cochabamba, exigen su anulación y advierten con bloqueos si no son escuchados."
+        },
+        {
+          "type": "paragraph",
+          "text": "El segundo punto fue el caso del dirigente campesino Nelson Virreira. Un juez dispuso en octubre seis meses de detención preventiva en el penal de San Sebastián, mientras se investiga su presunta participación en los 53 días de bloqueos que vivió el país."
+        },
+        {
+          "type": "paragraph",
+          "text": "En el ampliado se calificó el proceso como persecución política contra la organización campesina. El Gobierno sostiene que se trata de una investigación penal. Tampoco hay una sola voz en el campesinado: una dirigencia de la Confederación Sindical rechazó públicamente que exista persecución y tomó distancia de las movilizaciones del sector afín al expresidente Evo Morales."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quien enfrenta un proceso judicial conserva la presunción de inocencia mientras no exista sentencia. Esta publicación recoge lo que se dijo en el ampliado y lo que han sostenido otras partes, sin dar por probada ninguna acusación."
+        },
+        {
+          "type": "heading",
+          "text": "Cuentas de la Central"
+        },
+        {
+          "type": "paragraph",
+          "text": "En la rendición económica se aclaró que la Central no maneja grandes fondos propios y que muchas gestiones se sostienen con aportes mínimos de las bases. Viajes, trámites y reuniones salen, en buena medida, del bolsillo de los mismos afiliados."
+        },
+        {
+          "type": "paragraph",
+          "text": "Por eso se insistió en la asistencia. Las determinaciones de un ampliado rigen y se controlan durante noventa días, y no basta con que un par de delegados las conozca."
+        },
+        {
+          "type": "heading",
+          "text": "Información antes que rumor"
+        },
+        {
+          "type": "paragraph",
+          "text": "En un tema que divide opiniones, la dirigencia local tiene una responsabilidad: transmitir a las comunidades qué se resolvió, quién lo resolvió y qué consecuencias puede tener. Un bloqueo, una marcha o un viaje a la ciudad afectan la siembra, el transporte y la escuela. Las bases necesitan conocer los motivos y también las distintas posiciones antes de decidir."
+        },
+        {
+          "type": "heading",
+          "text": "Lo local no puede perderse"
+        },
+        {
+          "type": "paragraph",
+          "text": "Entre la discusión nacional y la agenda del valle hay un riesgo conocido: que la primera ocupe toda la reunión y los pedidos de agua, aulas y caminos queden para el final, cuando muchos ya se marcharon."
+        },
+        {
+          "type": "paragraph",
+          "text": "El debate inicial sobre cómo ordenar la jornada muestra que las bases son conscientes de ello. Fijar tiempos para cada punto, empezar puntualmente y dejar por escrito las resoluciones permite tratar ambas cosas: la solidaridad que la organización decida expresar y el seguimiento de las obras que cada comunidad espera."
+        },
+        {
+          "type": "paragraph",
+          "text": "La asamblea tiene noventa días para hacer cumplir lo resuelto. Ese plazo es una buena vara para medir también a sus propios dirigentes en el próximo informe."
+        },
+        {
+          "type": "heading",
+          "text": "Cronología"
+        },
+        {
+          "type": "list",
+          "text": "4 sep. Inicio de las marchas mencionadas en el ampliado.\n15 sep. Audiencia de la dirigencia local con el Gobernador.\n26 sep. Un ampliado del sector afín a Morales exige abrogar decretos.\n6 oct. Aprehensión de Nelson Virreira en Cochabamba.\n7 oct. Un juez dispone seis meses de detención preventiva."
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/kilometro118/page-04-x40.webp",
+          "alt_text": "Dirigentes y bases en el salón de reuniones de Arque.",
+          "caption": "Dirigentes y bases en el salón de reuniones. Sombreros, aguayos y bancas de madera durante una sesión que se llevó en quechua y castellano."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "slug": "no-hay-plata-para-los-premios",
+      "title": "«No hay plata» para los premios",
+      "subtitle": null,
+      "excerpt": "La dirigencia reclama que la Alcaldía no cubra el material prometido para el campeonato.",
+      "category": "deportes",
+      "category_name": "Deportes",
+      "format": "news",
+      "language": "es",
+      "page_start": 7,
+      "page_end": 7,
+      "display_order": 7,
+      "is_featured": false,
+      "published_at": "2026-12-01T12:00:00-04:00",
+      "date": "Diciembre de 2026",
+      "date_time": "2026-12-01",
+      "reading_time": 1,
+      "image": "/images/kilometro118/page-07-x64.webp",
+      "image_alt": "Partido de fútbol en la cancha comunal de césped sintético, rodeada de cerros.",
+      "image_credit": "Partido en la cancha de césped sintético, rodeada de cerros y árboles: uno de los puntos de encuentro más concurridos.",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "El fútbol reúne a las comunidades como pocas actividades. Para el campeonato de septiembre se esperaba apoyo municipal en premios y material: mallas, pelotas y trofeos. El informe presentado en la asamblea señaló que ese apoyo no se estaba cubriendo y que la explicación fue la falta de presupuesto."
+        },
+        {
+          "type": "paragraph",
+          "text": "La molestia fue evidente. No se trata solo del trofeo: el campeonato es el momento en que los jóvenes de Valle Khochi, Vinto, Tarakachi o Perasani se miden en la misma cancha y las familias bajan al pueblo, compran, venden comida y conversan."
+        },
+        {
+          "type": "paragraph",
+          "text": "La dirigencia pidió que los compromisos asumidos se cumplan y que, cuando no sea posible, se avise con tiempo para que las comunidades puedan organizarse. La cancha, en cambio, no quedó vacía. El día de nuestra visita había equipos corriendo y vendedoras junto al enmallado."
+        },
+        {
+          "type": "heading",
+          "text": "Más que un campeonato"
+        },
+        {
+          "type": "paragraph",
+          "text": "El deporte comunal es también organización. Armar un torneo obliga a fijar fechas, inscribir equipos, cuidar la cancha, nombrar árbitros y reunir premios. Cada sindicato asume una parte y los jóvenes aprenden a representar a su comunidad."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cuando el apoyo prometido no llega, el costo se reparte entre las familias. Por eso el reclamo apunta a algo más amplio que una pelota: pide que la palabra empeñada por el municipio tenga respaldo en el presupuesto."
+        },
+        {
+          "type": "paragraph",
+          "text": "La solución puede ser sencilla: incluir desde el inicio del año una partida para actividades deportivas, con montos conocidos, y acordar por escrito qué entrega cada parte. Así nadie llega al día de la final preguntando quién pondrá los trofeos."
+        },
+        {
+          "type": "heading",
+          "text": "Una cancha para todos"
+        },
+        {
+          "type": "paragraph",
+          "text": "El césped sintético permite jugar en cualquier época y se ha convertido en un lugar de reunión. Mantener las líneas, las mallas y la limpieza alarga su vida. Es una tarea que pueden compartir la Alcaldía, los equipos y quienes venden alrededor, porque todos ganan cuando la cancha está llena."
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/kilometro118/page-07-x64.webp",
+          "alt_text": "Partido de fútbol en la cancha comunal de césped sintético, rodeada de cerros.",
+          "caption": "Partido en la cancha de césped sintético, rodeada de cerros y árboles: uno de los puntos de encuentro más concurridos."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "de-la-tierra-al-mercado",
+      "title": "De la tierra al mercado: así se sostiene Arque",
+      "subtitle": null,
+      "excerpt": "Trigo, papa, maíz y frutales de valle, junto con ganado menor y comercio de cercanía, alimentan a las familias.",
+      "category": "economia",
+      "category_name": "Economía",
+      "format": "reportage",
+      "language": "es",
+      "page_start": 8,
+      "page_end": 8,
+      "display_order": 8,
+      "is_featured": false,
+      "published_at": "2026-12-01T12:00:00-04:00",
+      "date": "Diciembre de 2026",
+      "date_time": "2026-12-01",
+      "reading_time": 1,
+      "image": "/images/kilometro118/page-08-x72.webp",
+      "image_alt": "Parcela de cultivo al pie de las serranías de Arque.",
+      "image_credit": "Parcela verde al pie de la serranía. La agricultura familiar es la base de la vida económica del municipio.",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "La economía de Arque se apoya en la agricultura y la cría de animales. La Carta Orgánica municipal nombra una despensa amplia: papa, trigo, oca, cebada, arveja, haba, tarwi, papaliza, maíz, quinua, isaño y avena. La variedad se explica por la geografía: el municipio va de los fondos de valle, cerca de los 2.700 metros, a alturas que llegan a los 4.500, y cada piso permite cosas distintas."
+        },
+        {
+          "type": "paragraph",
+          "text": "En las zonas bajas prosperan los frutales; en las altas, los tubérculos, los cereales de altura y los rebaños de ovejas y camélidos. El mismo documento reconoce riqueza mineral —oro, estaño, plata, plomo, zinc, wólfram, caliza, yeso y mármol— y plantea fortalecer la agricultura y la minería."
+        },
+        {
+          "type": "heading",
+          "text": "Semilla que vuelve"
+        },
+        {
+          "type": "paragraph",
+          "text": "La Gobernación impulsa, según el informe sindical, un fondo rotatorio de trigo: la familia recibe un quintal de semilla y devuelve un quintal después de cosechar, para que otro productor pueda sembrar. También se ofrecen plantines de chirimoya y manzana a 15 bolivianos cada uno, precio subvencionado. Quedan pendientes las palas y picotas comprometidas."
+        },
+        {
+          "type": "heading",
+          "text": "Comerciar con ch’alla y trueque"
+        },
+        {
+          "type": "paragraph",
+          "text": "El intercambio en Arque no pasa solo por los billetes. La norma municipal reconoce el trueque, la ch’alla y el dinero como formas de relación económica, y valora el ayni y la mink’a, el trabajo recíproco y colectivo. Un registro de la asociación de municipios señala además una feria semanal los domingos."
+        },
+        {
+          "type": "paragraph",
+          "text": "La feria agropecuaria que la Central anunció para octubre buscaba justamente acercar al productor y al comprador, sin intermediarios. El reto de fondo es sacar la cosecha: sin camino transitable, el producto se queda en la parcela o se vende barato."
+        },
+        {
+          "type": "heading",
+          "text": "Productos de Arque"
+        },
+        {
+          "type": "list",
+          "text": "Granos: Trigo, cebada, maíz, quinua y avena.\nTubérculos: Papa, oca, papaliza e isaño.\nLegumbres: Arveja, haba y tarwi.\nFrutales: Chirimoya y manzana.\nGanado: Ovejas y camélidos."
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/kilometro118/page-08-x72.webp",
+          "alt_text": "Parcela de cultivo al pie de las serranías de Arque.",
+          "caption": "Parcela verde al pie de la serranía. La agricultura familiar es la base de la vida económica del municipio."
+        },
+        {
+          "path": "/images/kilometro118/page-08-x71.webp",
+          "alt_text": "Tractor a la sombra: la mecanización ayuda, pero las pendientes limitan su uso.",
+          "caption": "Tractor a la sombra: la mecanización ayuda, pero las pendientes limitan su uso."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "el-rio-que-da-vida-y-quita-casas",
+      "title": "El río que da vida y quita casas",
+      "subtitle": null,
+      "excerpt": "Las lluvias convierten el cauce en frontera: aíslan comunidades, entierran parcelas y obligan a empezar de nuevo.",
+      "category": "territorio",
+      "category_name": "Territorio",
+      "format": "reportage",
+      "language": "es",
+      "page_start": 9,
+      "page_end": 9,
+      "display_order": 9,
+      "is_featured": false,
+      "published_at": "2026-12-01T12:00:00-04:00",
+      "date": "Diciembre de 2026",
+      "date_time": "2026-12-01",
+      "reading_time": 2,
+      "image": "/images/kilometro118/page-09-x79.webp",
+      "image_alt": "El río Arque crecido, con sedimentos al pie de las laderas.",
+      "image_credit": "El río Arque crecido, color de tierra, arrastra sedimentos al pie de laderas erosionadas.",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "La mayor parte del año el río Arque parece un camino de piedras. Con las primeras lluvias fuertes cambia en horas. El agua baja desde las alturas cargada de barro, ensancha su paso y busca lo que antes fue suyo. El río nace de la corriente de Tacopaya y continúa hacia el este, como afluente de la cuenca del río Grande."
+        },
+        {
+          "type": "paragraph",
+          "text": "Las cifras de los últimos años muestran que no se trata de un susto ocasional. En diciembre de 2021 el entonces alcalde declaró al municipio zona de desastre y pidió cemento para defensivos y trabajos de dragado. Los pobladores del barrio Qhochi tuvieron que salir de noche para ponerse a salvo, mientras el lodo cubría casas y corrales."
+        },
+        {
+          "type": "paragraph",
+          "text": "En 2025 la emergencia se repitió, con deslizamientos y desbordes en la región andina de Cochabamba. Arque quedó entre los municipios señalados en situación crítica, junto con Bolívar, Tacopaya y Tapacarí."
+        },
+        {
+          "type": "heading",
+          "text": "Cruzar como se puede"
+        },
+        {
+          "type": "paragraph",
+          "text": "Donde no hay puente, el cauce es la vía. Los trufis eligen el paso entre piedras, bajan la velocidad y avanzan con el agua en las llantas. Si la crecida es grande, no pasa nadie. Un puente concluido y defensivos a tiempo cambiarían esa escena."
+        },
+        {
+          "type": "paragraph",
+          "text": "El problema tiene además una raíz en las laderas. La pendiente, la poca cobertura vegetal y los suelos sueltos facilitan que la lluvia arrastre material. Por eso el manejo de microcuenca importa también como prevención: retener agua y suelo arriba reduce la fuerza que llega abajo."
+        },
+        {
+          "type": "heading",
+          "text": "Las riadas en cifras"
+        },
+        {
+          "type": "list",
+          "text": "2021: Riadas y granizada: al menos 15 viviendas colapsadas, animales muertos y cultivos perdidos; el agua llegó al barrio Qhochi tras destruir un muro.\n2025: Alerta roja en marzo: más de 300 familias afectadas y 44 hectáreas bajo el agua, según evaluación preliminar. En Cochi, San Isidro, la corriente se llevó el cementerio.\n2026: En octubre, Defensa Civil entregó ayuda humanitaria en la Alcaldía a familias damnificadas por riadas."
+        },
+        {
+          "type": "heading",
+          "text": "Antes de cruzar"
+        },
+        {
+          "type": "list",
+          "text": "No entre al cauce con agua turbia que sube.\nEspere en zona alta y avise a su comunidad.\nNo cruce de noche una crecida."
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/kilometro118/page-09-x79.webp",
+          "alt_text": "El río Arque crecido, con sedimentos al pie de las laderas.",
+          "caption": "El río Arque crecido, color de tierra, arrastra sedimentos al pie de laderas erosionadas."
+        },
+        {
+          "path": "/images/kilometro118/page-09-x80.webp",
+          "alt_text": "Nubes de tormenta sobre el valle: el anuncio que todo vecino aprende a leer.",
+          "caption": "Nubes de tormenta sobre el valle: el anuncio que todo vecino aprende a leer."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "viajar-a-arque-salir-temprano-y-volver-a-tiempo",
+      "title": "Viajar a Arque: salir temprano y volver a tiempo",
+      "subtitle": null,
+      "excerpt": "La capital provincial está a unos 131 kilómetros de Cochabamba por carretera; el viaje supera las tres horas.",
+      "category": "viajes",
+      "category_name": "Viajes",
+      "format": "guide",
+      "language": "es",
+      "page_start": 10,
+      "page_end": 10,
+      "display_order": 10,
+      "is_featured": false,
+      "published_at": "2026-12-01T12:00:00-04:00",
+      "date": "Diciembre de 2026",
+      "date_time": "2026-12-01",
+      "reading_time": 2,
+      "image": "/images/kilometro118/page-10-x87.webp",
+      "image_alt": "Letrero del Sindicato Mixto de Transporte Primero de Mayo Arque.",
+      "image_credit": "El letrero del Sindicato Mixto de Transporte «Primero de Mayo Arque» anuncia salidas diarias.",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Dónde queda"
+        },
+        {
+          "type": "paragraph",
+          "text": "Arque es municipio y capital de la provincia del mismo nombre, en el oeste del departamento de Cochabamba. Limita al norte con Tapacarí, al noreste con Sipe Sipe, al este con Sicaya y Capinota, al sur con municipios de Potosí, al suroeste con Bolívar y al oeste con Tacopaya."
+        },
+        {
+          "type": "paragraph",
+          "text": "El antiguo letrero de la estación fija dos cifras que identifican al pueblo: kilómetro 118,192 de la vía férrea y 2.700,46 metros de elevación. De esa marca toma su nombre este periódico."
+        },
+        {
+          "type": "paragraph",
+          "text": "Conviene llevar abrigo para la mañana, protección para el sol del mediodía y agua. En época de lluvias, antes de salir hay que preguntar por el estado del río y del camino."
+        },
+        {
+          "type": "paragraph",
+          "text": "El recorrido pasa por Quillacollo, punto donde muchos viajeros del valle bajo pueden sumarse, y sigue por Parotani antes de internarse en la zona andina. El paisaje cambia de huertas y ciudades a quebradas estrechas, laderas rojizas y el lecho pedregoso que acompaña buena parte del último tramo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dentro del municipio, las comunidades se conectan por caminos de tierra. Para llegar a ellas se recomienda coordinar con anticipación, porque no todas tienen transporte diario, y calcular tiempo adicional en época húmeda."
+        },
+        {
+          "type": "heading",
+          "text": "Datos para el viaje"
+        },
+        {
+          "type": "list",
+          "text": "Ruta: Cochabamba, Colcapirhua, Quillacollo, Parotani, Pongo y Arque.\nParada: En Cochabamba, referencia publicada: final de la av. 6 de Agosto, junto a la de Capinota. Confírmela.\nSalidas: El sindicato anuncia salidas diarias a las 6:30 y 9:30, y otra por la tarde.\nTrufi: Hasta las 16:00; el último, a las 16:30.\nContrato: Posible; hay vehículos de 13 o 14 asientos.\nTiempo: Tres horas o más, según camino y río.\nPasaje: Confírmelo en la parada antes de viajar."
+        },
+        {
+          "type": "heading",
+          "text": "Conversación junto a la parada"
+        },
+        {
+          "type": "paragraph",
+          "text": "Una vecina de Arque, esposa de uno de los dirigentes que participaban en la asamblea, nos despejó la duda que tiene todo visitante: cómo volver."
+        },
+        {
+          "type": "paragraph",
+          "text": "¿Hasta qué hora camina el trufi?"
+        },
+        {
+          "type": "quote",
+          "text": "Hasta las 4:00, y el último trufi sale a las 4:30."
+        },
+        {
+          "type": "paragraph",
+          "text": "¿Y se puede salir a cualquier hora?"
+        },
+        {
+          "type": "quote",
+          "text": "No."
+        },
+        {
+          "type": "paragraph",
+          "text": "¿Y si no encontramos?"
+        },
+        {
+          "type": "quote",
+          "text": "Si quieren, contrato; llevamos, no hay ningún problema."
+        },
+        {
+          "type": "paragraph",
+          "text": "¿Cuántos entran?"
+        },
+        {
+          "type": "quote",
+          "text": "Hay otros que tienen 13 o 14 asientos; a gusto de ustedes."
+        },
+        {
+          "type": "paragraph",
+          "text": "La respuesta resume la lógica del transporte local: horarios cortos, vehículos compartidos y, cuando se pierde el último, la opción de contratar un viaje completo entre varios pasajeros."
+        },
+        {
+          "type": "heading",
+          "text": "Consejos de ida y vuelta"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quien viaja desde Cochabamba conviene que tome la primera salida: así le quedan varias horas para conocer, almorzar y regresar sin apuros. Al bajar, lo primero es preguntar cuándo parte el último vehículo y dónde espera."
+        },
+        {
+          "type": "paragraph",
+          "text": "Los horarios pueden variar en días de feria, de fiesta o cuando el camino está dañado. El letrero del sindicato es la referencia, y la confirmación del conductor, la última palabra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Para grupos escolares, delegaciones deportivas o familias que viajan a la fiesta, el contrato suele ser la opción más cómoda: permite fijar la hora de regreso y viajar con la carga."
+        },
+        {
+          "type": "heading",
+          "text": "Antes de salir"
+        },
+        {
+          "type": "list",
+          "text": "Pregunte por el río y el camino.\nLleve efectivo, agua y abrigo.\nAnote la hora del último trufi.\nAcuerde el precio si contrata."
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/kilometro118/page-10-x87.webp",
+          "alt_text": "Letrero del Sindicato Mixto de Transporte Primero de Mayo Arque.",
+          "caption": "El letrero del Sindicato Mixto de Transporte «Primero de Mayo Arque» anuncia salidas diarias."
+        },
+        {
+          "path": "/images/kilometro118/page-10-x88.webp",
+          "alt_text": "Un trufi atraviesa el lecho del río con la carga en la parrilla.",
+          "caption": "Un trufi atraviesa el lecho del río con la carga en la parrilla."
+        },
+        {
+          "path": "/images/kilometro118/page-10-x89.webp",
+          "alt_text": "Con el bulto a la espalda: muchos trayectos terminan a pie.",
+          "caption": "Con el bulto a la espalda: muchos trayectos terminan a pie."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "la-larga-travesia-un-nombre-y-dos-siglos",
+      "title": "La larga travesía: un nombre y dos siglos",
+      "subtitle": null,
+      "excerpt": "Arque fue creado como municipio el 23 de enero de 1826 y vivió el auge y el silencio del ferrocarril.",
+      "category": "historia",
+      "category_name": "Historia",
+      "format": "chronicle",
+      "language": "es",
+      "page_start": 11,
+      "page_end": 11,
+      "display_order": 11,
+      "is_featured": false,
+      "published_at": "2026-12-01T12:00:00-04:00",
+      "date": "Diciembre de 2026",
+      "date_time": "2026-12-01",
+      "reading_time": 2,
+      "image": "/images/kilometro118/page-11-x97.webp",
+      "image_alt": "Letrero ferroviario de Arque bajo el cielo de Cochabamba.",
+      "image_credit": "Letrero ferroviario de Arque: entre Higuerani y Colcha, kilómetro 118,192 y 2.700,46 metros de elevación.",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "La Carta Orgánica municipal explica el nombre con una imagen: Arque se entiende como «la larga travesía», porque la provincia ha sido considerada la más alejada del centro de Cochabamba. No es difícil comprenderlo cuando el camino se pliega entre quebradas y el valle aparece recién al final."
+        },
+        {
+          "type": "paragraph",
+          "text": "El territorio ya figuraba en la administración colonial. Con la creación de la intendencia de Cochabamba, en 1783, Arque constituía un partido. Al nacer la República, aquel partido dio forma a la nueva jurisdicción. El municipio fija su creación el 23 de enero de 1826 y se reconoce como uno de los primeros de Bolivia; cada año celebra esa fecha como aniversario. Su norma fundamental recuerda además la participación de los arqueños en las luchas por la independencia."
+        },
+        {
+          "type": "heading",
+          "text": "Un mapa que se achica"
+        },
+        {
+          "type": "paragraph",
+          "text": "La provincia fue mucho más extensa. En 1908 se separó el territorio que formó la provincia de Capinota. El 30 de septiembre de 1941 una ley creó una segunda sección municipal, Tacopaya. Hoy la provincia tiene dos municipios, Arque y Tacopaya, y una superficie de 1.077 kilómetros cuadrados."
+        },
+        {
+          "type": "heading",
+          "text": "El tiempo del tren"
+        },
+        {
+          "type": "paragraph",
+          "text": "La línea que unió Oruro con Cochabamba entró en servicio en 1917, con algo más de 200 kilómetros de recorrido. Arque quedó en su trayecto como estación. El tren acercó mercados, trajo viajeros y dio movimiento a un pueblo encajonado entre montañas. El letrero que todavía se conserva nombra a sus vecinos de vía: Higuerani hacia un lado y Colcha hacia el otro."
+        },
+        {
+          "type": "paragraph",
+          "text": "Aquel tiempo terminó. Los derrumbes golpearon repetidamente los rieles y, después de la capitalización y privatización de la empresa ferroviaria estatal en 1996, el servicio quedó interrumpido. Con el tren se fueron empleos y movimiento. La migración hizo el resto, y hoy algunas casonas permanecen cerradas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Recuperar esa memoria no exige esperar el regreso de las locomotoras. Basta empezar por conservar los letreros, fotografiar lo que queda de la vía y registrar el testimonio de quienes viajaron en ella."
+        },
+        {
+          "type": "heading",
+          "text": "Memoria con archivo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Los registros parroquiales de Arque, que arrancan en el siglo XVIII, guardan bautizos, matrimonios y defunciones de generaciones enteras. Junto con las actas comunales y las fotografías familiares forman un archivo disperso que merece cuidado."
+        },
+        {
+          "type": "paragraph",
+          "text": "La historia de un municipio no vive solo en las fechas oficiales. Vive en cómo se llamaban los lugares, quién sembraba dónde y qué traía el tren."
+        },
+        {
+          "type": "heading",
+          "text": "Fechas clave"
+        },
+        {
+          "type": "list",
+          "text": "1783: Arque figura como partido de la intendencia de Cochabamba.\n1826: Creación del municipio, 23 de enero.\n1908: Se desprende Capinota.\n1917: Tren entre Oruro y Cochabamba.\n1941: Nace la sección de Tacopaya.\n1969: Accidente que cuesta la vida a Barrientos.\n1996: Privatización ferroviaria; luego cesa el servicio."
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/kilometro118/page-11-x97.webp",
+          "alt_text": "Letrero ferroviario de Arque bajo el cielo de Cochabamba.",
+          "caption": "Letrero ferroviario de Arque: entre Higuerani y Colcha, kilómetro 118,192 y 2.700,46 metros de elevación."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "slug": "el-dia-en-que-un-presidente-cayo-en-arque",
+      "title": "El día en que un presidente cayó en Arque",
+      "subtitle": null,
+      "excerpt": "René Barrientos Ortuño murió cuando su helicóptero se estrelló poco después de despegar del pueblo. El busto y su placa mantienen viva la fecha.",
+      "category": "historia",
+      "category_name": "Historia",
+      "format": "reportage",
+      "language": "es",
+      "page_start": 12,
+      "page_end": 12,
+      "display_order": 12,
+      "is_featured": false,
+      "published_at": "2026-12-01T12:00:00-04:00",
+      "date": "Diciembre de 2026",
+      "date_time": "2026-12-01",
+      "reading_time": 2,
+      "image": "/images/kilometro118/page-12-x105.webp",
+      "image_alt": "Busto de René Barrientos en la plaza de Arque.",
+      "image_credit": "Busto del general René Barrientos en la plaza. La placa, fechada el 27 de abril de 1976, es un homenaje a siete años de su muerte.",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Aquel domingo, el presidente Barrientos cumplía una de sus frecuentes visitas al área rural. Había salido de Cochabamba en helicóptero, acompañado por el piloto y un edecán. Aterrizó en una cancha de básquet de Arque, entregó una escuela que llevaba el nombre de John F. Kennedy y conversó con los campesinos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Al elevarse para superar los cerros que rodean el pueblo, la aeronave chocó con cables de telégrafo y teléfono, rebotó y se precipitó sobre un lecho seco. Cuando los vecinos llegaron hasta los restos en llamas, los tres ocupantes habían muerto. Eran alrededor de las dos menos veinte de la tarde."
+        },
+        {
+          "type": "paragraph",
+          "text": "La noticia dio la vuelta al mundo. Barrientos, militar nacido en Tarata en 1919, había llegado al poder tras el golpe de 1964 y gobernaba como presidente constitucional desde 1966. Su figura sigue discutida: cultivó una cercanía intensa con sectores campesinos y su gobierno fue también de represión contra movimientos sociales y de combate a la guerrilla de Ernesto Che Guevara."
+        },
+        {
+          "type": "heading",
+          "text": "La inscripción"
+        },
+        {
+          "type": "paragraph",
+          "text": "En la plaza, la placa del pedestal reproduce una frase que sus admiradores le atribuyen: «Al llanto de mi pueblo prefiero el sacrificio de mi vida». Está fechada el 27 de abril de 1976."
+        },
+        {
+          "type": "paragraph",
+          "text": "Los circuitos que describen los atractivos del municipio mencionan además la llamada Tumba del General, nombre popular del lugar que recuerda la tragedia. Para Arque, aquel episodio es parte de su biografía, aunque no la resume. Contarlo con fechas, nombres y matices permite que los más jóvenes lo conozcan sin convertirlo en leyenda ni olvidarlo."
+        },
+        {
+          "type": "heading",
+          "text": "Después del accidente"
+        },
+        {
+          "type": "paragraph",
+          "text": "Barrientos fue sepultado en Cochabamba. El vicepresidente Luis Adolfo Siles Salinas asumió la presidencia, y ese mismo año otro golpe militar volvió a cambiar el rumbo del país. La muerte en Arque cerró de manera brusca una etapa política."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sobre las causas se habló mucho durante décadas. La versión más conocida es la del choque con los cables al despegar, y es la que aquí recogemos. Las sospechas que circularon después no cuentan con una prueba que permita darlas por ciertas."
+        },
+        {
+          "type": "heading",
+          "text": "Una tarea para la escuela"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quedan en el municipio personas que escucharon de sus padres cómo fue aquella tarde. Grabar esos relatos, con nombre, fecha y lugar, permitiría comparar lo que dicen los documentos con lo que guarda la memoria de la gente."
+        },
+        {
+          "type": "paragraph",
+          "text": "La plaza puede ser el punto de partida: el busto, la placa y los recordatorios familiares ofrecen preguntas concretas para empezar a investigar."
+        },
+        {
+          "type": "heading",
+          "text": "Cómo mirar un monumento"
+        },
+        {
+          "type": "paragraph",
+          "text": "Un busto no dicta una sola lectura. Conviene preguntarse quién lo levantó, en qué año y qué quiso recordar."
+        },
+        {
+          "type": "paragraph",
+          "text": "En el caso de Arque, la fecha de la placa muestra que el homenaje se renovó años después del accidente."
+        },
+        {
+          "type": "paragraph",
+          "text": "La memoria local guarda gratitud, preguntas y silencios."
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/kilometro118/page-12-x105.webp",
+          "alt_text": "Busto de René Barrientos en la plaza de Arque.",
+          "caption": "Busto del general René Barrientos en la plaza. La placa, fechada el 27 de abril de 1976, es un homenaje a siete años de su muerte."
+        },
+        {
+          "path": "/images/kilometro118/page-12-x104.webp",
+          "alt_text": "«Recuerdo de la familia Arrazola. Arque, octubre 2015»: las familias también dejan memoria en el pueblo.",
+          "caption": "«Recuerdo de la familia Arrazola. Arque, octubre 2015»: las familias también dejan memoria en el pueblo."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "slug": "piedra-abajo-adobe-arriba-y-campanas-al-cielo",
+      "title": "Piedra abajo, adobe arriba y campanas al cielo",
+      "subtitle": null,
+      "excerpt": "El templo, las casonas y los portales cuentan cómo se levantó el pueblo con lo que daba la montaña.",
+      "category": "patrimonio",
+      "category_name": "Patrimonio",
+      "format": "reportage",
+      "language": "es",
+      "page_start": 13,
+      "page_end": 13,
+      "display_order": 13,
+      "is_featured": false,
+      "published_at": "2026-12-01T12:00:00-04:00",
+      "date": "Diciembre de 2026",
+      "date_time": "2026-12-01",
+      "reading_time": 1,
+      "image": "/images/kilometro118/page-13-x113.webp",
+      "image_alt": "Fachada de la iglesia parroquial de Arque.",
+      "image_credit": "El templo parroquial: fachada blanca, portada en arco con detalles dorados, ojo de buey y espadaña de piedra.",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Un templo que ordena el pueblo"
+        },
+        {
+          "type": "paragraph",
+          "text": "La iglesia es la referencia que primero se busca. Se sube por una escalinata hasta una fachada encalada que contrasta con la piedra rojiza del campanario. Su construcción se atribuye al párroco Mariano de la Cruz Lozada. La historia parroquial es antigua: existen registros eclesiásticos de Arque que se remontan a 1770."
+        },
+        {
+          "type": "paragraph",
+          "text": "La portada combina un arco de medio punto, molduras pintadas de color ocre y una puerta de madera reforzada. Encima, una abertura circular deja entrar la luz. La espadaña, ese muro con vanos que sostiene las campanas, es un recurso común en la arquitectura religiosa andina de raíz colonial."
+        },
+        {
+          "type": "heading",
+          "text": "Materiales del lugar"
+        },
+        {
+          "type": "paragraph",
+          "text": "En las calles se repite una receta eficaz: zócalo de piedra para aislar la humedad, muros gruesos de adobe, revoque de barro y techos sostenidos por madera. El adobe conserva el calor de noche y refresca de día."
+        },
+        {
+          "type": "paragraph",
+          "text": "Las puertas altas y angostas, los dinteles de madera y las ventanas pequeñas hablan de otra época. Algunas casas muestran dos niveles; otras conservan portales de piedra que revelan antiguas familias acomodadas."
+        },
+        {
+          "type": "heading",
+          "text": "Calles que acompañan"
+        },
+        {
+          "type": "paragraph",
+          "text": "El adoquinado reciente ordena el paso y reduce el barro. Conviven allí casas antiguas con construcciones nuevas de ladrillo, señal de un pueblo que cambia y que debe decidir qué conserva."
+        },
+        {
+          "type": "heading",
+          "text": "Cuidar lo que queda"
+        },
+        {
+          "type": "paragraph",
+          "text": "El desgaste por lluvia y abandono es visible. Techos en buen estado, desagües y revoques con barro, sin cemento que atrape la humedad, alargan la vida de un muro de tierra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Antes de demoler, conviene fotografiar y medir."
+        },
+        {
+          "type": "paragraph",
+          "text": "Un portal rescatado vale más que una copia nueva."
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/kilometro118/page-13-x113.webp",
+          "alt_text": "Fachada de la iglesia parroquial de Arque.",
+          "caption": "El templo parroquial: fachada blanca, portada en arco con detalles dorados, ojo de buey y espadaña de piedra."
+        },
+        {
+          "path": "/images/kilometro118/page-13-x112.webp",
+          "alt_text": "La espadaña con sus campanas, labrada en bloques de piedra rojiza.",
+          "caption": "La espadaña con sus campanas, labrada en bloques de piedra rojiza."
+        },
+        {
+          "path": "/images/kilometro118/page-13-x114.webp",
+          "alt_text": "Casa de dos niveles: el revoque desprendido deja ver adobes y piedra.",
+          "caption": "Casa de dos niveles: el revoque desprendido deja ver adobes y piedra."
+        },
+        {
+          "path": "/images/kilometro118/page-13-x115.webp",
+          "alt_text": "Portal de piedra labrada con dovelas, pilastras y puerta de madera con abanico.",
+          "caption": "Portal de piedra labrada con dovelas, pilastras y puerta de madera con abanico."
+        },
+        {
+          "path": "/images/kilometro118/page-13-x116.webp",
+          "alt_text": "Muro de barro sobre zócalo de piedra, puertas de tablas y vereda de lajas.",
+          "caption": "Muro de barro sobre zócalo de piedra, puertas de tablas y vereda de lajas."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "slug": "pan-flor-y-maiz-en-la-mesa-arquena",
+      "title": "Pan, flor y maíz en la mesa arqueña",
+      "subtitle": null,
+      "excerpt": "El chillijchi, el sut’u, el pan y las empanadas cuentan cómo los productos de Arque llegan a la mesa y a sus ferias.",
+      "category": "cultura",
+      "category_name": "Cultura",
+      "format": "reportage",
+      "language": "es",
+      "page_start": 14,
+      "page_end": 14,
+      "display_order": 14,
+      "is_featured": false,
+      "published_at": "2026-12-01T12:00:00-04:00",
+      "date": "Diciembre de 2026",
+      "date_time": "2026-12-01",
+      "reading_time": 2,
+      "image": "/images/kilometro118/page-14-x123.webp",
+      "image_alt": "Plato servido en Arque con arroz, pollo guisado, papa y verduras.",
+      "image_credit": "Plato servido en Arque: arroz, pollo guisado, papa y verduras.",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "La cocina de Arque tiene nombre propio. La Carta Orgánica señala como plato típico el chillijchi y como bebida tradicional el sut’u. El chillijchi toma su nombre de la flor roja del ceibo: las flores, frescas o secas, se preparan en frituras con harina y huevo, a veces con cebolla y tomate, y en otras cocinas del valle se hacen en ají."
+        },
+        {
+          "type": "paragraph",
+          "text": "A su lado están el pan y las empanadas, de queso y dulces, que en fiesta ocupan un lugar de honor. Hace años la Alcaldía convocó, junto con la celebración de la Virgen del Rosario, una Feria Tradicional del Pan, la Empanada, el Sut’u, el Chillijchi y los productos andinos."
+        },
+        {
+          "type": "paragraph",
+          "text": "En los días corrientes, junto a la cancha o en la plaza, se come lo que reconforta: un plato abundante de arroz, papa y pollo, panes recién salidos y refrescos servidos al momento. La chicha, según la norma municipal, se elabora para acontecimientos especiales."
+        },
+        {
+          "type": "heading",
+          "text": "Del campo a la olla"
+        },
+        {
+          "type": "paragraph",
+          "text": "Buena parte de lo que llega al plato nace cerca. La papa, el maíz, el trigo, el haba y la arveja que se siembran en el municipio sostienen las sopas, los guisos y los motes de cada día. El trigo, además, vuelve convertido en pan."
+        },
+        {
+          "type": "paragraph",
+          "text": "El chillijchi pide paciencia: hay que recoger la flor en su temporada, limpiarla y quitarle el amargor antes de cocinar. Por eso es un plato que se asocia con la mano experta de las abuelas y con la transmisión de la receta en la cocina familiar."
+        },
+        {
+          "type": "paragraph",
+          "text": "Para el visitante, probar la comida local es también una forma directa de apoyar a quienes la preparan. Conviene preguntar qué hay ese día, porque la oferta sigue el ritmo de las cosechas, de la feria y de la fiesta."
+        },
+        {
+          "type": "paragraph",
+          "text": "Las vendedoras junto a la cancha cumplen un papel que pocas veces se reconoce: alimentan a jugadores y visitantes, y convierten un partido en un encuentro de pueblo."
+        },
+        {
+          "type": "heading",
+          "text": "Para probar"
+        },
+        {
+          "type": "list",
+          "text": "Chillijchi: plato de flor de ceibo.\nSut’u: bebida tradicional.\nPan y empanadas de queso y dulces."
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/kilometro118/page-14-x123.webp",
+          "alt_text": "Plato servido en Arque con arroz, pollo guisado, papa y verduras.",
+          "caption": "Plato servido en Arque: arroz, pollo guisado, papa y verduras."
+        },
+        {
+          "path": "/images/kilometro118/page-14-x124.webp",
+          "alt_text": "Panes en mano, junto al enmallado de la cancha.",
+          "caption": "Panes en mano, junto al enmallado de la cancha."
+        },
+        {
+          "path": "/images/kilometro118/page-14-x125.webp",
+          "alt_text": "Vendedora atiende su puesto bajo el sol.",
+          "caption": "Vendedora atiende su puesto bajo el sol."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "slug": "octubre-se-viste-de-devocion",
+      "title": "Octubre se viste de devoción",
+      "subtitle": null,
+      "excerpt": "La Virgen del Rosario convoca al pueblo y a las comunidades de altura durante tres días.",
+      "category": "cultura",
+      "category_name": "Cultura",
+      "format": "chronicle",
+      "language": "es",
+      "page_start": 14,
+      "page_end": 14,
+      "display_order": 15,
+      "is_featured": false,
+      "published_at": "2026-12-01T12:00:00-04:00",
+      "date": "Diciembre de 2026",
+      "date_time": "2026-12-01",
+      "reading_time": 2,
+      "image": "/images/kilometro118/page-13-x113.webp",
+      "image_alt": "Fachada del templo parroquial de Arque.",
+      "image_credit": "El templo parroquial: fachada blanca, portada en arco con detalles dorados, ojo de buey y espadaña de piedra.",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "La fiesta patronal de la Virgen del Rosario, con fecha central el 7 de octubre, es una de las principales de la provincia. Participan vecinos, visitantes y familias que bajan desde las zonas altas."
+        },
+        {
+          "type": "paragraph",
+          "text": "La víspera se reza ante la imagen y los grupos de las comunidades bailan al son de charangos y lechiwayus hasta cerca de la medianoche, con fuegos artificiales. El segundo día, tras la misa a la que asisten el sacerdote, las autoridades, los pasantes y los prestes, la procesión recorre las cuatro esquinas de la plaza y las calles principales; luego la celebración sigue en las casas, con comida y bebida. El tercer día se nombra a los pasantes del año siguiente."
+        },
+        {
+          "type": "heading",
+          "text": "La música y el vestido"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pinquillo, sicu, caja, bombo, charango, julajula y pututu figuran entre los instrumentos que Arque reconoce como propios. La vestimenta tradicional masculina incluye juk’uta, pantalón de bayeta, camisa, chaqueta, poncho, chuspa, chumpi y chulu; la femenina, pollera de bayeta y blusa."
+        },
+        {
+          "type": "paragraph",
+          "text": "La ch’alla y la q’uwa acompañan los momentos importantes. Son gestos de reciprocidad con la tierra que conviven con la fe católica."
+        },
+        {
+          "type": "heading",
+          "text": "Pasantes y prestes"
+        },
+        {
+          "type": "paragraph",
+          "text": "La fiesta se sostiene gracias a quienes asumen el cargo de organizarla. Los pasantes y prestes ponen tiempo, recursos y su casa para recibir a los demás. Al hacerlo cumplen con la Virgen y también con la comunidad, que más tarde devolverá la ayuda según la costumbre del ayni."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nombrar a los sucesores el tercer día asegura la continuidad: nadie se marcha sin saber quién llevará la celebración al año siguiente."
+        },
+        {
+          "type": "heading",
+          "text": "Volver al pueblo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Octubre puede ser también una ocasión de regreso para quienes migraron: la fiesta ofrece un motivo para reencontrarse con los parientes y volver a la casa familiar."
+        },
+        {
+          "type": "paragraph",
+          "text": "El municipio celebra además el 23 de enero su creación como municipio, con la bandera verde esmeralda, amarillo áureo y blanco, el escudo y el himno a Arque."
+        },
+        {
+          "type": "heading",
+          "text": "Cuidar la fiesta"
+        },
+        {
+          "type": "paragraph",
+          "text": "Una celebración que reúne a tanta gente necesita previsión: agua para beber, puntos de aseo, recojo de residuos y atención de salud cercana. El río y la plaza agradecen que cada visitante se lleve su basura."
+        },
+        {
+          "type": "paragraph",
+          "text": "También conviene registrar la fiesta. Las melodías de pinquillo y charango, los pasos de cada grupo y los nombres de quienes organizan son parte del patrimonio que la propia norma municipal manda proteger. Una grabación hecha con permiso hoy será mañana un documento para las escuelas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quien llegue de fuera hará bien en preguntar antes de fotografiar, aceptar con cortesía lo que se le invite y recordar que no asiste a un espectáculo montado para turistas, sino a un compromiso de fe y de comunidad."
+        },
+        {
+          "type": "heading",
+          "text": "Calendario arqueño"
+        },
+        {
+          "type": "list",
+          "text": "23 ene.: Aniversario del municipio.\nAgo.: Fechas feriales: agropecuaria, 23 al 26; camélidos, cuarto domingo.\n8 sep.: Virgen de Guadalupe.\n7 oct.: Virgen del Rosario.\n8 oct.: Virgen de la Candelaria, según la Carta Orgánica."
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/kilometro118/page-13-x113.webp",
+          "alt_text": "Fachada del templo parroquial de Arque.",
+          "caption": "El templo parroquial: fachada blanca, portada en arco con detalles dorados, ojo de buey y espadaña de piedra."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "slug": "caminar-arque-del-pueblo-al-bosque-encantado",
+      "title": "Caminar Arque: del pueblo al bosque encantado",
+      "subtitle": null,
+      "excerpt": "Calles con sombra, un valle de colores, aguas termales, ruinas y relatos de duendes esperan a quien llega sin prisa.",
+      "category": "turismo",
+      "category_name": "Turismo",
+      "format": "guide",
+      "language": "es",
+      "page_start": 15,
+      "page_end": 15,
+      "display_order": 16,
+      "is_featured": false,
+      "published_at": "2026-12-01T12:00:00-04:00",
+      "date": "Diciembre de 2026",
+      "date_time": "2026-12-01",
+      "reading_time": 2,
+      "image": "/images/kilometro118/page-15-x132.webp",
+      "image_alt": "Valle de Arque con río, parcelas y serranías.",
+      "image_credit": "El valle visto desde la ladera: río, parcelas y serranías.",
+      "content": [
+        {
+          "type": "heading",
+          "text": "El Bosque Encantado"
+        },
+        {
+          "type": "paragraph",
+          "text": "En Berenguela hay un sitio que la gente nombra con una mezcla de respeto y curiosidad: el Bosque Encantado. Es un bosque nativo al que la tradición oral rodea de historias sobre duendes y apariciones."
+        },
+        {
+          "type": "paragraph",
+          "text": "De este bosque circulan pocas versiones escritas. Lo que sí está registrado es su fama de lugar de duendes y apariciones, y su inclusión entre los atractivos naturales del municipio. No hemos querido completar con la imaginación lo que corresponde contar a quienes crecieron cerca de él."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quien quiera conocerlo puede empezar por preguntar a los mayores de Berenguela qué se dice de sus árboles, quién lo contó primero y en qué momento del día se recomienda pasar."
+        },
+        {
+          "type": "paragraph",
+          "text": "La riqueza del relato oral está en esos detalles, que cambian de una familia a otra y que se pierden cuando nadie los anota."
+        },
+        {
+          "type": "paragraph",
+          "text": "Recoger estas narraciones, en quechua y en castellano, es una tarea pendiente para las escuelas del municipio."
+        },
+        {
+          "type": "heading",
+          "text": "Cómo se recoge un relato"
+        },
+        {
+          "type": "paragraph",
+          "text": "Basta una libreta, una grabadora y respeto. Conviene pedir permiso, anotar quién cuenta, dónde lo escuchó y en qué idioma, y no corregir ni completar la historia. Dos versiones distintas no se contradicen: muestran que el relato está vivo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Un pequeño cuaderno comunal con estas narraciones, ilustrado por los propios estudiantes, serviría para leer en clase y para recibir al visitante con algo que solo Arque puede ofrecer."
+        },
+        {
+          "type": "heading",
+          "text": "Qué conocer"
+        },
+        {
+          "type": "paragraph",
+          "text": "El primer atractivo es el propio casco antiguo: el templo, la plaza, las gradas, los empedrados y las casonas. El patrimonio ferroviario añade otra capa, con el letrero de la estación como testigo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fuera del pueblo, los registros turísticos destacan las aguas termales de Cabra Cancha y de Colcha, las zonas arqueológicas y las ruinas de Inca Pucara, también llamada Callajchullpa, además del valle del río Arque."
+        },
+        {
+          "type": "paragraph",
+          "text": "El paisaje es un espectáculo en sí mismo. Las serranías altas contrastan con barrancos profundos y las laderas parecen cuadros de colores por las distintas capas de tierra y roca. Desde los altos del camino se abren miradores naturales sobre el cauce y las parcelas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quien observe con paciencia puede ver águilas, halcones, perdices, vizcachas y zorros."
+        },
+        {
+          "type": "paragraph",
+          "text": "La artesanía en tejidos, herramientas agrícolas y alfarería completa la visita."
+        },
+        {
+          "type": "heading",
+          "text": "Turismo que cuide"
+        },
+        {
+          "type": "paragraph",
+          "text": "El municipio tiene condiciones para el turismo de caminata y el agroturismo, con participación de las familias. Para que sea posible faltan señalización, guías locales formados, lugares donde comer y dormir, y baños públicos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Empezar en pequeño es razonable: un recorrido por el pueblo guiado por jóvenes, una ficha de cada sitio y horarios claros de transporte. Los ingresos deben quedar en las comunidades."
+        },
+        {
+          "type": "paragraph",
+          "text": "Para termas, ruinas y Berenguela pida orientación en el pueblo y vaya con guía local. Pida permiso para fotografiar personas y no se lleve piedras ni restos."
+        },
+        {
+          "type": "heading",
+          "text": "Recorrido sugerido"
+        },
+        {
+          "type": "list",
+          "text": "Llegar temprano.\nPlaza y templo.\nCalles y portales.\nMemoria ferroviaria.\nMirada al valle.\nVolver antes del último trufi."
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/kilometro118/page-15-x132.webp",
+          "alt_text": "Valle de Arque con río, parcelas y serranías.",
+          "caption": "El valle visto desde la ladera: río, parcelas y serranías."
+        },
+        {
+          "path": "/images/kilometro118/page-15-x133.webp",
+          "alt_text": "Gradas de piedra entre muros y jardines.",
+          "caption": "Gradas de piedra entre muros y jardines."
+        },
+        {
+          "path": "/images/kilometro118/page-15-x134.webp",
+          "alt_text": "Calle empedrada bajo los árboles.",
+          "caption": "Calle empedrada bajo los árboles."
+        },
+        {
+          "path": "/images/kilometro118/page-15-x135.webp",
+          "alt_text": "Calle angosta entre muros antiguos.",
+          "caption": "Calle angosta entre muros antiguos."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "slug": "quienes-somos-en-arque",
+      "title": "Quiénes somos en Arque",
+      "subtitle": null,
+      "excerpt": "La Villa de Arque y sus comunidades reúnen a 10.632 habitantes, según el Censo 2024. El quechua y el castellano conviven en las asambleas y en la vida cotidiana.",
+      "category": "comunidad",
+      "category_name": "Comunidad",
+      "format": "profile",
+      "language": "es",
+      "page_start": 16,
+      "page_end": 16,
+      "display_order": 17,
+      "is_featured": false,
+      "published_at": "2026-12-01T12:00:00-04:00",
+      "date": "Diciembre de 2026",
+      "date_time": "2026-12-01",
+      "reading_time": 2,
+      "image": "/images/kilometro118/page-16-x144.webp",
+      "image_alt": "Calle empedrada de Arque entre viviendas y montañas.",
+      "image_credit": "Calle empedrada hacia el fondo del valle: adobe, ladrillo nuevo y, al final, la montaña.",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Arque es un municipio rural. Su gente se reparte entre la Villa de Arque y comunidades dispersas en valles y alturas, muchas organizadas en subcentrales y sindicatos: Valle Khochi, Tarakachi, Vinto, Chapapani Chico, Ch’agu y Perasani, entre otras."
+        },
+        {
+          "type": "paragraph",
+          "text": "El Censo 2001 registró 11.806 habitantes en el municipio; el de 2024, 10.632. Toda la provincia, con Tacopaya, suma 21.382. La disminución municipal acompaña una historia conocida en el campo: jóvenes que parten a la ciudad o más lejos en busca de estudio y trabajo."
+        },
+        {
+          "type": "paragraph",
+          "text": "La población tiene raíz quechua y usa a diario el quechua y el castellano, los dos idiomas que reconoce la Carta Orgánica. Sus habitantes se nombran bolivianos, cochabambinos y arqueños."
+        },
+        {
+          "type": "paragraph",
+          "text": "La vida social gira en torno a la asamblea, la feria, la fiesta, la cancha y el trabajo compartido. El ayni devuelve la ayuda recibida; la mink’a junta brazos para una tarea común. Son formas antiguas que siguen resolviendo problemas muy actuales."
+        },
+        {
+          "type": "heading",
+          "text": "Lo que viene"
+        },
+        {
+          "type": "paragraph",
+          "text": "La agenda queda escrita: agua potable y pozos, tres aulas en Perasani, coliseo en Valle Khochi, microrriegos, la microcuenca de 25 comunidades, el asfaltado y la conclusión del Puente María. Su cumplimiento dirá si los jóvenes encuentran razones para quedarse."
+        },
+        {
+          "type": "heading",
+          "text": "Hablan dos lenguas"
+        },
+        {
+          "type": "paragraph",
+          "text": "En las reuniones se pasa del quechua al castellano sin anuncio previo. Un informe puede empezar en uno y cerrarse en otro. El bilingüismo no es un adorno: permite que mayores y jóvenes entiendan lo que se decide y puedan discutirlo."
+        },
+        {
+          "type": "paragraph",
+          "text": "También por eso la información pública debería llegar en ambas lenguas, por radio, en asambleas y en carteles visibles en la plaza y en las paradas."
+        },
+        {
+          "type": "heading",
+          "text": "Las mujeres presentes"
+        },
+        {
+          "type": "paragraph",
+          "text": "En el ampliado vimos comunarias de pollera y sombrero que escuchaban, tejían y tomaban la palabra. Fue precisamente una dirigente la que ordenó el debate al comienzo de la jornada. En el mercado, en la parcela y en la cocina, su trabajo sostiene buena parte de la economía familiar."
+        },
+        {
+          "type": "heading",
+          "text": "Autoridades y organización"
+        },
+        {
+          "type": "paragraph",
+          "text": "El municipio se gobierna con un alcalde y un concejo elegidos por voto, mientras las comunidades se articulan en sindicatos, subcentrales y la Central. Ambas estructuras se necesitan: una administra el presupuesto y la otra recoge las demandas y controla su cumplimiento."
+        },
+        {
+          "type": "paragraph",
+          "text": "La relación pasa por reuniones de planificación como la del 16 de julio, por pedidos formales y también por reclamos cuando un compromiso no se cumple. Que ese diálogo quede por escrito protege a las dos partes."
+        },
+        {
+          "type": "paragraph",
+          "text": "El nuevo gobierno municipal tiene por delante casi todo su mandato. Es el momento de acordar un modo de trabajo con informes periódicos y respuestas con fecha."
+        },
+        {
+          "type": "heading",
+          "text": "Autoridades en la edición impresa"
+        },
+        {
+          "type": "list",
+          "text": "Alcalde: Marcelino Cruz Jiménez (MTS), electo en las subnacionales de 2026.\nGobernador: Leonardo Loza, de Cochabamba, en funciones desde mayo de 2026.\nSindicales: Central Sindical, subcentrales y dirigentes de cada comunidad.\nRelación: La Central presenta demandas, pide informes y reclama compromisos."
+        }
+      ],
+      "media": [
+        {
+          "path": "/images/kilometro118/page-16-x144.webp",
+          "alt_text": "Calle empedrada de Arque entre viviendas y montañas.",
+          "caption": "Calle empedrada hacia el fondo del valle: adobe, ladrillo nuevo y, al final, la montaña."
+        },
+        {
+          "path": "/images/kilometro118/page-16-x142.webp",
+          "alt_text": "Fachadas de colores y calle en pendiente.",
+          "caption": "Fachadas de colores y calle en pendiente."
+        },
+        {
+          "path": "/images/kilometro118/page-16-x143.webp",
+          "alt_text": "Detalle del adoquín de las calles.",
+          "caption": "Detalle del adoquín de las calles."
+        }
+      ]
+    }
+  ],
+  "source_pdf": "Kilometro_118_Arque_ (1).pdf",
+  "media_count": 35
+}
