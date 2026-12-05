@@ -1,0 +1,91 @@
+.carousel {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-areas: "label story controls";
+  align-items: stretch;
+  margin-bottom: clamp(19px, 2.6vw, 30px);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--surface);
+}
+
+.label {
+  grid-area: label;
+  display: flex;
+  align-items: center;
+  padding: 0 clamp(11px, 2vw, 24px);
+  background: #27231a;
+  color: var(--yellow);
+  font-size: .73rem;
+  font-weight: 880;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.viewport {
+  grid-area: story;
+  display: grid;
+  align-items: center;
+  overflow: hidden;
+}
+
+.story {
+  display: flex;
+  align-items: center;
+  gap: 9px 13px;
+  min-height: 47px;
+  padding: 8px clamp(11px, 1.7vw, 20px);
+  font-size: .87rem;
+  font-weight: 740;
+  line-height: 1.32;
+}
+
+.story:focus-visible { outline-offset: -3px; }
+.story:hover .headline { color: var(--accent-text); text-decoration: underline; }
+.story svg { color: var(--accent-text); flex-shrink: 0; }
+.headline { overflow-wrap: anywhere; }
+
+.category {
+  flex: 0 0 auto;
+  padding: 3px 6px;
+  border-radius: 3px;
+  background: var(--surface-soft);
+  color: var(--accent-text);
+  font-size: .64rem;
+  font-weight: 820;
+  letter-spacing: .065em;
+  text-transform: uppercase;
+}
+
+.controls {
+  grid-area: controls;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding-inline: 5px;
+}
+
+.controls button { min-width: 38px; min-height: 38px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  :global(body:has(.startup-loader-done)) .story { animation: next-headline .32s ease-out; }
+
+  @keyframes next-headline {
+    from { opacity: .25; transform: translateX(16px); }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .controls .pause { display: none; }
+}
+
+@media (max-width: 650px) {
+  .carousel {
+    grid-template-columns: 1fr auto;
+    grid-template-areas: "label controls" "story story";
+  }
+  .label { background: var(--surface-soft); color: var(--accent-text); }
+  .viewport { border-top: 1px solid var(--line); }
+  .controls { padding-block: 3px; }
+  .category { display: none; }
+}

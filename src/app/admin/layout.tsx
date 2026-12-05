@@ -11,9 +11,9 @@ export default function AdminLayout({ children }: { children: ReactNode }) {
     <div className="admin-area">
       <header className="admin-header">
         <div className="container admin-header-inner">
-          <Brand href="/admin" />
+          <Brand href="/admin" prefetch={false} />
           <div className="admin-header-actions">
-            <Link className="outline-button admin-account-link" href="/cuenta"><UserRound size={16} aria-hidden="true" /> Mi cuenta</Link>
+            <Link className="outline-button admin-account-link" href="/cuenta" prefetch={false}><UserRound size={16} aria-hidden="true" /> Mi cuenta</Link>
             <Link className="outline-button admin-site-link" href="/" aria-label="Ver periódico"><span>Ver periódico</span> <ArrowUpRight size={16} aria-hidden="true" /></Link>
           </div>
         </div>

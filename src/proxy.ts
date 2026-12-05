@@ -11,14 +11,22 @@ export async function proxy(request: NextRequest) {
       cookies: {
         getAll: () => request.cookies.getAll(),
         setAll(cookies, headers) {
-          cookies.forEach(({ name, value }) => request.cookies.set(name, value));
-          response = NextResponse.next({ request });
-          cookies.forEach(({ name, value, options }) => response.cookies.set(name, value, options));
+          const cookieResponse = new NextResponse();
+          for (const { name, value, options } of cookies) {
+            if (options.maxAge === 0) request.cookies.delete(name);
+            else request.cookies.set(name, value);
+            cookieResponse.cookies.set(name, value, options);
+          }
+          response = NextResponse.next({ request: { headers: request.headers } });
+          // La acción recibe las cookies actualizadas como parte de la petición.
+          // El navegador las recibe sin provocar otra navegación del panel.
+          for (const cookie of cookieResponse.headers.getSetCookie()) response.headers.append("Set-Cookie", cookie);
           Object.entries(headers ?? {}).forEach(([name, value]) => response.headers.set(name, value));
         },
       },
     });
-    await supabase.auth.getClaims();
+    // El proxy solo renueva las cookies. Cada ruta protegida verifica al usuario.
+    await supabase.auth.getSession();
   }
   response.headers.set("Cache-Control", "private, no-store");
   return response;

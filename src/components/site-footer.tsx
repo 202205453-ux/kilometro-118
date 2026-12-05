@@ -14,7 +14,10 @@ export function SiteFooter() {
           <Link href="/admin">Panel editorial <ArrowUpRight size={14} /></Link>
         </nav>
       </div>
-      <div className="container footer-line">Comunicación Social · Universidad Mayor de San Simón</div>
+      <div className="container footer-line">
+        <p>Comunicación Social · Universidad Mayor de San Simón</p>
+        <p>Autora <strong>Nayely Noelia López Villca</strong></p>
+      </div>
     </footer>
   );
 }

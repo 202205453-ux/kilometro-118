@@ -65,7 +65,7 @@ export function SiteHeader({ stories }: { stories: SearchStory[] }) {
       </div>
       <div className="container masthead">
         <div className="masthead-identity">
-          <Brand />
+          <Brand animate />
           <p>Valle, río y memoria <span>· Periódico de Arque</span></p>
         </div>
         <div className="header-actions">
